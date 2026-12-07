@@ -3,7 +3,7 @@
 
 I used Python and the OpenAI API to turn Waldgeist product details and photos into draft Etsy listings. The CSV contained 10 listings. I generated drafts for the Horse Chestnuts Set, Personalized Art Nouveau Flat Pouches, and Gothic Raven Pillow Cover.
 
-- [Notebook and workflow](day4_product_listings_complete.ipynb)
+- [Notebook and workflow](day4_AlexDragon_product_listings.ipynb)
 - [Chestnut listing](chestnut_listing.json)
 - [Batch inputs, request IDs, and final listings](batch_results.json)
 
